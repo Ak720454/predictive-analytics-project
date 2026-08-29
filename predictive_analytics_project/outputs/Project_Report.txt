@@ -1,0 +1,35 @@
+PREDICTIVE ANALYTICS USING HISTORICAL DATA
+
+1. ABSTRACT
+This project builds a predictive analytics system for forecasting monthly sales from historical data. Linear Regression is combined with time-trend and seasonal features. A Streamlit dashboard presents trends, test predictions, evaluation metrics and future forecasts.
+
+2. OBJECTIVES
+• Clean and preprocess historical data.
+• Identify trend and seasonal patterns.
+• Build a regression forecasting model.
+• Evaluate model accuracy using MAE, RMSE and R².
+• Visualize predictions and future trends.
+
+3. DATASET
+The supplied dataset contains 72 monthly records from January 2020 to December 2025. Columns are Date, Sales and Orders. It is synthetic and intended for academic demonstration.
+
+4. TECHNOLOGIES
+Python, Pandas, NumPy, Scikit-learn, Matplotlib and Streamlit.
+
+5. METHODOLOGY
+Dates are converted to datetime and sorted. TimeIndex captures long-term trend. MonthSin and MonthCos represent the repeating annual seasonal cycle. Linear Regression is trained on the first 80% of observations and tested on the final 20% to preserve chronological order.
+
+6. EVALUATION
+MAE is the average absolute prediction error. RMSE emphasizes larger errors. R² measures the proportion of variance explained by the model. These metrics are calculated automatically by the application.
+
+7. DASHBOARD
+The application provides historical trend visualization, actual-versus-predicted test results, KPI cards, adjustable 1–24 month forecasting and CSV download.
+
+8. BUSINESS APPLICATIONS
+Forecasts can support inventory planning, budgeting, staffing, marketing and revenue planning.
+
+9. LIMITATIONS
+The dataset is synthetic. Linear Regression may not capture sudden market changes, promotions, holidays or complex nonlinear patterns. Future work can compare ARIMA, Prophet and tree-based models.
+
+10. CONCLUSION
+The project demonstrates an end-to-end predictive analytics workflow from historical data preprocessing to forecasting, evaluation and interactive visualization.
